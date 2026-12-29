@@ -71,7 +71,7 @@ source ~/.bashrc
 ~/.acme.sh/acme.sh --install-cronjob
 
 # 生成参数
-domain=omnirouters.com
+domain=library.byui.edu
 keys=$(docker run --rm ghcr.io/sagernet/sing-box generate reality-keypair)
 private_key=$(echo $keys | awk -F " " '{print $2}')
 public_key=$(echo $keys | awk -F " " '{print $4}')
@@ -94,11 +94,6 @@ cat > /opt/sing-box/config/config.json <<-EOF
   "log": {
     "level": "info",
     "timestamp": true
-  },
-  "dns": {
-    "servers": [
-      {"tag": "google", "type": "tls", "server": "8.8.8.8"}
-    ]
   },
   "inbounds": [
     {
