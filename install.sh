@@ -71,7 +71,7 @@ source ~/.bashrc
 ~/.acme.sh/acme.sh --install-cronjob
 
 # 生成参数
-domain=library.byui.edu
+domain=www.wiche.edu
 keys=$(docker run --rm ghcr.io/sagernet/sing-box generate reality-keypair)
 private_key=$(echo $keys | awk -F " " '{print $2}')
 public_key=$(echo $keys | awk -F " " '{print $4}')
